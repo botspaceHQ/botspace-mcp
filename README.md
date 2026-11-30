@@ -70,6 +70,29 @@ Then start the server from the MCP view and sign in when VS Code asks. BotSpace 
 
 Add **BotSpace** from the Connectors directory in Claude (web, desktop and mobile).
 
+### Claude Code
+
+Install the BotSpace plugin from this repository:
+
+```
+/plugin install botspace --marketplace botspaceHQ/botspace-mcp
+```
+
+On Claude Code versions before 2.1.275, add the marketplace first, then install:
+
+```
+/plugin marketplace add botspaceHQ/botspace-mcp
+/plugin install botspace@botspace
+```
+
+Then run `/mcp`, pick the BotSpace server and choose **Authenticate** to sign in. Or skip the plugin and add the server directly:
+
+```sh
+claude mcp add --transport http botspace https://mcp.bot.space/v1/mcp
+```
+
+This repository is also the Claude Code plugin and marketplace (`.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` and `.mcp.json`).
+
 ### Other MCP clients
 
 Add a remote (Streamable HTTP) server with the URL `https://mcp.bot.space/v1/mcp`. The client discovers the sign-in from the server. BotSpace is also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/) as `space.bot.mcp/botspace`.
@@ -103,6 +126,7 @@ This repository holds the public listing files; the server itself is deployed fr
 |---|---|
 | `server.json` | [Official MCP Registry](https://registry.modelcontextprotocol.io/) entry `space.bot.mcp/botspace` |
 | `.cursor-plugin/plugin.json`, `mcp.json` | Cursor Marketplace and cursor.directory |
+| `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json` | Claude Code plugin and marketplace |
 | `assets/logo.png` | Logo for every listing |
 
 To update the registry entry, bump `version` in `server.json` (the registry rejects an existing version), then publish from this folder with [`mcp-publisher`](https://modelcontextprotocol.io/registry/quickstart). Ownership of `mcp.bot.space` is proved over HTTP: the server serves the public key at `https://mcp.bot.space/.well-known/mcp-registry-auth`, and you sign in with the matching private key, which is never committed:
