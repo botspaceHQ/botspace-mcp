@@ -1,0 +1,26 @@
+{
+    "name": "botspace",
+    "displayName": "BotSpace",
+    "description": "Manage your WhatsApp, Instagram and email inbox, contacts, campaigns, tickets, AI agent and reports in BotSpace from Claude Code.",
+    "version": "1.0.0",
+    "author": {
+        "name": "BotSpace",
+        "url": "https://bot.space"
+    },
+    "homepage": "https://bot.space",
+    "repository": "https://github.com/botspaceHQ/botspace-mcp",
+    "keywords": [
+        "whatsapp",
+        "instagram",
+        "inbox",
+        "crm",
+        "customer-support",
+        "marketing",
+        "shopify",
+        "botspace"
+    ],
+    "icon": "./assets/logo.png",
+    "documentationUrl": "https://github.com/botspaceHQ/botspace-mcp#readme",
+    "supportUrl": "https://help.bot.space/en",
+    "privacyPolicyUrl": "https://bot.space/privacy"
+}

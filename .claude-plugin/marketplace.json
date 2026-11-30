@@ -1,0 +1,15 @@
+{
+    "name": "botspace",
+    "description": "Official BotSpace plugins for Claude Code.",
+    "owner": {
+        "name": "BotSpace",
+        "url": "https://bot.space"
+    },
+    "plugins": [
+        {
+            "name": "botspace",
+            "source": "./",
+            "description": "BotSpace inbox, contacts, campaigns, tickets, AI agent and reports, through the hosted BotSpace MCP server."
+        }
+    ]
+}
