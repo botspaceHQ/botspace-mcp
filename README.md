@@ -94,3 +94,20 @@ You need a BotSpace account. [Sign up](https://dashboard.bot.space/signup) if yo
 
 - Help center: https://help.bot.space/en
 - Privacy policy: https://bot.space/privacy
+
+## For maintainers
+
+This repository holds the public listing files; the server itself is deployed from BotSpace's main codebase.
+
+| File | Used by |
+|---|---|
+| `server.json` | [Official MCP Registry](https://registry.modelcontextprotocol.io/) entry `space.bot.mcp/botspace` |
+| `.cursor-plugin/plugin.json`, `mcp.json` | Cursor Marketplace and cursor.directory |
+| `assets/logo.png` | Logo for every listing |
+
+To update the registry entry, bump `version` in `server.json` (the registry rejects an existing version), then publish from this folder with [`mcp-publisher`](https://modelcontextprotocol.io/registry/quickstart). Ownership of `mcp.bot.space` is proved over HTTP: the server serves the public key at `https://mcp.bot.space/.well-known/mcp-registry-auth`, and you sign in with the matching private key, which is never committed:
+
+```sh
+mcp-publisher login http --domain mcp.bot.space --private-key "$MCP_REGISTRY_PRIVATE_KEY"
+mcp-publisher publish
+```
