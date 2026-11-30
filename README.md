@@ -135,3 +135,7 @@ To update the registry entry, bump `version` in `server.json` (the registry reje
 mcp-publisher login http --domain mcp.bot.space --private-key "$MCP_REGISTRY_PRIVATE_KEY"
 mcp-publisher publish
 ```
+
+## License
+
+The files in this repository are released under the [MIT License](LICENSE). The BotSpace name and logo are trademarks of BotSpace Technologies OÜ and are not covered by that license.
