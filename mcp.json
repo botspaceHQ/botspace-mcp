@@ -1,0 +1,7 @@
+{
+    "mcpServers": {
+        "botspace": {
+            "url": "https://mcp.bot.space/v1/mcp"
+        }
+    }
+}

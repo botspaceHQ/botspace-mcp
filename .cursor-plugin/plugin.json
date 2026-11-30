@@ -1,0 +1,12 @@
+{
+    "name": "botspace",
+    "description": "Manage your WhatsApp, Instagram and email inbox, contacts, campaigns, tickets, AI agent and reports in BotSpace from Cursor.",
+    "version": "1.0.0",
+    "author": {
+        "name": "BotSpace"
+    },
+    "homepage": "https://bot.space",
+    "repository": "https://github.com/botspaceHQ/botspace-mcp",
+    "keywords": ["whatsapp", "instagram", "inbox", "crm", "customer-support", "marketing", "shopify", "botspace"],
+    "logo": "assets/logo.png"
+}
