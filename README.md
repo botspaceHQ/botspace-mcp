@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="BotSpace" width="96" height="96">
+  <img src="https://dashboard.bot.space/images/botspace-mcp-icon.png" alt="BotSpace" width="96" height="96">
 </p>
 
 <h1 align="center">BotSpace MCP</h1>
@@ -127,12 +127,12 @@ This repository holds the public listing files; the server itself is deployed fr
 | `server.json` | [Official MCP Registry](https://registry.modelcontextprotocol.io/) entry `space.bot.mcp/botspace` |
 | `.cursor-plugin/plugin.json`, `mcp.json` | Cursor Marketplace and cursor.directory |
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json` | Claude Code plugin and marketplace |
-| `assets/logo.png` | Logo for every listing |
+| `assets/` | Logo for every listing |
 
 To update the registry entry, bump `version` in `server.json` (the registry rejects an existing version), then publish from this folder with [`mcp-publisher`](https://modelcontextprotocol.io/registry/quickstart). Ownership of `mcp.bot.space` is proved over HTTP: the server serves the public key at `https://mcp.bot.space/.well-known/mcp-registry-auth`, and you sign in with the matching private key, which is never committed:
 
 ```sh
-mcp-publisher login http --domain mcp.bot.space --private-key "$MCP_REGISTRY_PRIVATE_KEY"
+mcp-publisher login http --domain mcp.bot.space --private-key YOUR_PRIVATE_KEY_HEX
 mcp-publisher publish
 ```
 
