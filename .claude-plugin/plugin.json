@@ -9,6 +9,7 @@
     },
     "homepage": "https://bot.space",
     "repository": "https://github.com/botspaceHQ/botspace-mcp",
+    "license": "MIT",
     "keywords": [
         "whatsapp",
         "instagram",
