@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://cursor.com/install-mcp?name=BotSpace&config=eyJ1cmwiOiJodHRwczovL21jcC5ib3Quc3BhY2UvdjEvbWNwIn0="><img src="https://cursor.com/deeplink/mcp-install-dark.png" alt="Add BotSpace to Cursor" height="32"></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=botspace&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.bot.space%2Fv1%2Fmcp%22%7D"><img src="https://img.shields.io/badge/VS_Code-Install_BotSpace-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install BotSpace in VS Code" height="32"></a>
 </p>
 
 BotSpace is a customer messaging platform for growing businesses, with a shared inbox, WhatsApp campaigns, tickets, an AI agent and deep Shopify integration. The BotSpace MCP server is hosted by BotSpace at:
@@ -47,6 +48,23 @@ Click **Add to Cursor** above, or install **BotSpace** from the Cursor Marketpla
 ```
 
 This repository is also the BotSpace plugin for the Cursor Marketplace (`.cursor-plugin/plugin.json` and `mcp.json`).
+
+### VS Code
+
+Click **Install in VS Code** above, or add it to `.vscode/mcp.json` in your project (or your user `mcp.json`):
+
+```json
+{
+    "servers": {
+        "botspace": {
+            "type": "http",
+            "url": "https://mcp.bot.space/v1/mcp"
+        }
+    }
+}
+```
+
+Then start the server from the MCP view and sign in when VS Code asks. BotSpace tools are available in Copilot Chat's agent mode.
 
 ### Claude
 
