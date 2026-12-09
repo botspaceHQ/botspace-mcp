@@ -2,8 +2,8 @@
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "name": "space.bot.mcp/botspace",
     "title": "BotSpace",
-    "description": "Work with your BotSpace inbox, contacts, campaigns, tickets, AI agent and reports.",
-    "version": "1.0.1",
+    "description": "Manage your BotSpace WhatsApp, Instagram and email inbox, contacts, campaigns, tickets and AI agent.",
+    "version": "1.0.2",
     "websiteUrl": "https://bot.space",
     "repository": {
         "url": "https://github.com/botspaceHQ/botspace-mcp",
